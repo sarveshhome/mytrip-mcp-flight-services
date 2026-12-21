@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/FlightBooking.Api/FlightBooking.Api.csproj" />
+    <Project Path="src/FlightBooking.Application/FlightBooking.Application.csproj" />
+    <Project Path="src/FlightBooking.Domain/FlightBooking.Domain.csproj" />
+    <Project Path="src/FlightBooking.Infrastructure/FlightBooking.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/FlightBooking.UnitTests/FlightBooking.UnitTests.csproj" />
+  </Folder>
+</Solution>

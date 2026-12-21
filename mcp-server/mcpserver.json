@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "flight": {
+      "command": "python",
+      "args": ["-m", "mcp_server"],
+      "env": {
+        "FLIGHT_API_KEY": "dev-flight-api-key",
+        "FLIGHT_API_BASE_URL": "http://localhost:8002"
+      }
+    }
+  }
+}

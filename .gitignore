@@ -1,0 +1,33 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+*.vs/
+*.nupkg
+TestResults/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+dist/
+build/
+*.pyo
+
+# React / Node
+node_modules/
+dist/
+build/
+.next/
+*.log
+npm-debug.log*
+.env.local
+.env.*.local
+
+# General
+.DS_Store
+Thumbs.db
